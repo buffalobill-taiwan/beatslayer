@@ -42,4 +42,12 @@ const answers = [
       '827c16ac996c5b1ee382c560fdc27922753313c8f36d3ffecb4d800e2ca18dd4',
     ],
   },
+  {
+    code: 'G10_5',
+    hashes: [
+      'cb4893cb7a99f91fe64a12eac965fb1e15e09b0876e778c1c5e69dcbefc06003',
+      'a02048976c593316a09f2f5e3454bc652002601d3b0acea53802c7b3de7fbcd9',
+      '591660f53db9612a29c3353ce6f7fc39f330e8859747affd2382edb20ad11eb3',
+    ],
+  },
 ];
