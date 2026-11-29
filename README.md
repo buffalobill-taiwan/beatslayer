@@ -1,9 +1,10 @@
 # Beat Storm Slayer
 
 Beat Storm Slayer is a Magic: The Gathering Three Card Blind (3CB) puzzle.
-Find a third card that, alongside two copies of Black Lotus, beats two copies
-of Black Lotus and Elspeth, Sun’s Champion both on the play and on the draw.
-[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatchampion/)
+Build a deck with City of Traitors, Black Lotus, and a third card of your choice.
+Your deck must beat City of Traitors, Black Lotus, and Elspeth, Storm Slayer
+both on the play and on the draw for a 6–0 (WW) result.
+[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatslayer/)
 
 ## How to play
 
@@ -13,7 +14,7 @@ or Japanese names included in the puzzle. Your browser saves solved answers in
 local storage. Use **Reset progress** to start over.
 
 The [Rules](rule.html) show the two decks. The [Notes](note.html) explain the
-answer list and why several common guesses fail.
+answer hints and how progress is saved.
 
 ## Maintain the answer list
 

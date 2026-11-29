@@ -1,8 +1,8 @@
 const colorOrder = 'CWUBRGZAL';
-const storageKey = 'beatchampion:solved:v1';
+const storageKey = 'beatslayer:solved:v1';
 const starterAnswerIds = [
-  'bb5343c06955118bcdae9109f2b7d8a45a9b305c1ae85925132d93432c9528a8', // Barren Glory
-  'c058d34d312bf86fe3ce2f8fa6dc8e93c37d0ad09cdbbb9279e754ab3a36d206', // Laboratory Maniac
+  'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
+  '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff', // Jace, Wielder of Mysteries
 ];
 
 answers.sort((first, second) =>
@@ -373,7 +373,7 @@ downloadProgress.addEventListener('click', () => {
     if (url === 'data:,') throw new Error('Empty PNG');
     const link = document.createElement('a');
     link.href = url;
-    link.download = 'beatchampion-progress.png';
+    link.download = 'beatslayer-progress.png';
     link.click();
     shareImageError.hidden = true;
   } catch {
