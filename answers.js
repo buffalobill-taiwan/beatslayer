@@ -67,11 +67,35 @@ const answers = [
     ],
   },
   {
+    code: 'B7_8',
+    hashes: [
+      '656da0e2780c025aa719d3392ec47fdf20d9ebd2ef75fb6342ef9b53d6d16b41',
+      '029726bcca28da487a9a8c4ce7453516a21a2e274d118fffb90a2b87ccd28649',
+      '50550917b2ceb2b24404847e5b75f7dc771f0052853f473a08f7f1fab0d64750',
+    ],
+  },
+  {
+    code: 'G5_8',
+    hashes: [
+      'a57288e1432d77204177e5774c3bb7d52bd2e113ebb130c41975d047f6d86095',
+      '74f87917f3f0d538640d7afb72a45b452001e452294bef806a61d2fea6410f1f',
+      '1245901d0425ec4f7fe495a0a47f02a5ee957241d1db03e3a97207b60c375f32',
+    ],
+  },
+  {
     code: 'G6_4_7',
     hashes: [
       '533f73224f94eeea0fa7378e683563586b59f87161159653ae7a138b2669b759',
       'e80167e0ffb4392a595fc69e867ca08babad4b4d6eaba68d937b3208dd4a43df',
       'ecdc0eb559e0fb9aea78086f53986a1fac5ca2b4e9c418954ae063f6f4f1c7ff',
+    ],
+  },
+  {
+    code: 'G6_5',
+    hashes: [
+      '87fb29128b198424b5b0d788c3f040ce3ece369af3dd3d9a1396246d1715ea73',
+      'b5a123f026f601f625b0a984764e85f0e88a1547b8e5707431b24cd0386e12a6',
+      'aa6d0da87eb987c202c5551a7a4350ae8e2da8047cfee1ff9b6918489bcb917f',
     ],
   },
   {
