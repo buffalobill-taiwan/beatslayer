@@ -1,9 +1,5 @@
 const colorOrder = 'CWUBRGZAL';
-const storageKey = 'beatslayer:solved:v1';
-const starterAnswerIds = [
-  'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
-  '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff', // Jace, Wielder of Mysteries
-];
+const storageKey = 'beatslayer:solved:v2';
 
 answers.sort((first, second) =>
   colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]) ||
@@ -289,8 +285,6 @@ if (answers.length > 0) {
   updateProgress();
   if (solved.size === answers.length) {
     feedback.textContent = 'You found every answer!';
-  } else if (starterAnswerIds.every((id) => solved.has(id))) {
-    feedback.textContent = 'Input the Cardname';
   }
 }
 
