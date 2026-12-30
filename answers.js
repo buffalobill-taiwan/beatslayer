@@ -66,6 +66,30 @@ const answers = [
     ],
   },
   {
+    code: 'W8_2_3_9',
+    hashes: [
+      '0f04e02ff9c555767ff8978b70f02a11e461b2419c16a113644c756c470e018f',
+      '8243d83d2874fb7179aa1434e97971a32a5b0a05027d28900099c28b51e557f3',
+      'd072a36af4dac88834a8ce9f992cdf0df60363fc2e34bf2853c5c9e437a95c4f',
+    ],
+  },
+  {
+    code: 'W7_9',
+    hashes: [
+      'd5e9575b7f699e998288b2ec646ac349a87fb5647d5710a1c98dc911fd9d35b3',
+      '7dba73869a483599f3c2ce58d5836aa9d8ab4bdb08477ceb18ef683e8d09c2fd',
+      '3e94eadbca33a3041584d76763ed785ff2ba7a2cd6b2ed65599f897646329a80',
+    ],
+  },
+  {
+    code: 'W9_8',
+    hashes: [
+      'd6478435cc0787f543c4cba5a3abba9bc294ecdb1630b821e6e9e579f1839175',
+      '439b88e9a30e9ff71cdea98b5077181631fae2803c147f73e6e5cf357a356eb5',
+      '53cb5a3e9ca64d760cac813eea26d82bb7b348c76d620fbe46ff84f63d0239e7',
+    ],
+  },
+  {
     code: 'U8_6',
     hashes: [
       'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
@@ -80,6 +104,14 @@ const answers = [
       'c87f54d06bca568ed4de4ea5ae0bac4367090ff38716fbe03e6d1e89798c3fc9',
       '8e1f1611bed727a30119f74fe7a005aef459a18f9e6c04ff89fb46763fb6432d',
       '5118f78b7cee3896eb8d33c48c125ab2c2b83b65e7737ea4c8ec84499addfc3a',
+    ],
+  },
+  {
+    code: 'U6_9',
+    hashes: [
+      'b176f997458907d302a401fa6d6ca41aea552d650905316b1f55cc04f6f2c771',
+      'b543ee826dd80e3fd8a9c57e0319109669744b59ab7a8802fe8febe313dbce15',
+      '827c16ac996c5b1ee382c560fdc27922753313c8f36d3ffecb4d800e2ca18dd4',
     ],
   },
   {
@@ -166,6 +198,14 @@ const answers = [
       '67fb051c07e485a54011de2426d533035f679305d38e0d0941f04bfff2d62450',
       '5689233fa489bcd47a5920dedc68599e0507426463cf52ac215d04a56a0bbe8b',
       'e861c1a5cfe4502f8a3b93fb843851b496d56d1609cb73f287fa9b08dddcafc6',
+    ],
+  },
+  {
+    code: 'G5_2_8',
+    hashes: [
+      '9d1fd9743de367cf12f216078ab7063e419d67effb668266d337aa6817ccd67a',
+      '3d88c7d5aac4678efe77ca26e2099113440253e53d9b831f4bc2e0cc0a9c4d69',
+      'b31e74328c45e1245efc52bf848083d99f5313f6c8a35f8f8769a99d017f34c9',
     ],
   },
   {
