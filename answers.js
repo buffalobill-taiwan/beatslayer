@@ -210,6 +210,14 @@ const answers = [
     ],
   },
   {
+    code: 'G10_9_6',
+    hashes: [
+      'b660c7af86056e6a3082541a14043983bfb3fef55e088755fa69aebadf4fefdd',
+      'd7caedf26f59f0f1cdd3194ebd6d51035bc865e20bbb242cbecaedefe20f3f7a',
+      'd517d18b6158c74807f2aa2cb7aafe804e3f6a50978c8a3f2db0ef81297ad1cd',
+    ],
+  },
+  {
     code: 'Z5_3_12',
     hashes: [
       '11c2ddde8d996c0e918fb003f32da1367211398880920623ce6c4020b556e2c8',
