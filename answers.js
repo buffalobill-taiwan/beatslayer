@@ -315,14 +315,6 @@ const answers = [
     ],
   },
   {
-    code: 'A6_8',
-    hashes: [
-      '4e27abfc24d159313aa1616ba805e529aab96eb8f161802cc1f0a39e088a9ade',
-      '798b93d50bb4521458a4ab7e54e5c1666d978803cd8eaf0774cde363ab15c830',
-      '2ffec7c9a4579b9b88647c08a8a80400663e41f4925e6667f1003f1eb244217d',
-    ],
-  },
-  {
     code: 'A9_8',
     hashes: [
       '94342fbed3f844e7f10c06bf22a004dba482b3c6d198bdb0e8b1adb92dba07c5',
