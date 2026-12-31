@@ -1,5 +1,9 @@
 const colorOrder = 'CWUBRGZAL';
 const storageKey = 'beatslayer:solved:v2';
+const starterAnswerIds = [
+  'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
+  'bb5343c06955118bcdae9109f2b7d8a45a9b305c1ae85925132d93432c9528a8',
+];
 
 answers.sort((first, second) =>
   colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]) ||
@@ -285,6 +289,8 @@ if (answers.length > 0) {
   updateProgress();
   if (solved.size === answers.length) {
     feedback.textContent = 'You found every answer!';
+  } else if (starterAnswerIds.every((id) => solved.has(id))) {
+    feedback.textContent = 'Input the Cardname';
   }
 }
 
