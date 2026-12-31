@@ -304,6 +304,14 @@ const answers = [
     ],
   },
   {
+    code: 'Z9_10_5',
+    hashes: [
+      '96c4412da88552018b57e6ad45305b0a42469d3206b581dcca1b0ec8936c96f4',
+      '7f924bcaab63c63556cb315956532b16cf46797801a46945b2406eca04934351',
+      '6b1389f28cd761640c5eec3914ff67f56d8b8e2cdd6180b334b872c6d781f37c',
+    ],
+  },
+  {
     code: 'Z10',
     hashes: [
       'b9e73fec52be81ee446046431e72944bc5eaeb01dbec321be16d2d6ba22872dc',
