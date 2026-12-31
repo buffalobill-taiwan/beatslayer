@@ -148,6 +148,14 @@ const answers = [
     ],
   },
   {
+    code: 'G7_4',
+    hashes: [
+      'a107f5082e43e4c3218b36dc38ff4654b147b16593ae017c8d7ad9b633d9f898',
+      '2cceb0448dd01b702304f317461afbd2560eb66c1fad1ad988e49c1724a1983f',
+      '0c48112df727afec88a3083f5e9cbabf6da11ef7d303b2c3c864a33f1838bc44',
+    ],
+  },
+  {
     code: 'G8_3',
     hashes: [
       '53d1f6dfa14288bf872f1bb008bfae33a245105ef9fc24f796a1feaf3a1124ad',
