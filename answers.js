@@ -250,6 +250,14 @@ const answers = [
     ],
   },
   {
+    code: 'Z9_6',
+    hashes: [
+      '385c313dfce1edf48a3f15eb1eab5b21ed957cbfe96a35041b7327e5a15c46bc',
+      '14c289f2b138207b33e48709591ef2e00add2751a4531e7d13a36107c3ca7eaf',
+      '855cd6049dc18b9b7eba42a540a81083af5adcde849e301fed5cfe6d83adf652',
+    ],
+  },
+  {
     code: 'Z9_7',
     hashes: [
       '4902bbc648585c74e0885efa36fc655c4ec611d0f9b430916075908bb8def866',
