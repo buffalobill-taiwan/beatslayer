@@ -91,6 +91,14 @@ const answers = [
     ],
   },
   {
+    code: 'W10_2_3_5',
+    hashes: [
+      '37c95292cc34b78add728433490e601982b797dee6985e02aac664efa55fb088',
+      'fdcfc96303ec6a16c2ef7863b06d1119f5be54768e4cbf87fec7ad5819f26e95',
+      'dc06ccb817eb83a5e4738ef26d652f14b9be6f085d545f79d1f290d2e65b8dda',
+    ],
+  },
+  {
     code: 'U8_6',
     hashes: [
       'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
