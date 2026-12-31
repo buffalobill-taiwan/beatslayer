@@ -258,6 +258,14 @@ const answers = [
     ],
   },
   {
+    code: 'Z9_6b',
+    hashes: [
+      'ec0af54fe014f130280eb6d327d8c9b696456246326a584a65e7edd5ffdefdbc',
+      '74eff256f05fc09084fb08370da6f64380233413c3fffa464a43adabb512f462',
+      '60b67c585bca9d5dbc2382bf9acc49d131d3bbab73a2aaf863322fd28924f5f9',
+    ],
+  },
+  {
     code: 'Z9_7',
     hashes: [
       '4902bbc648585c74e0885efa36fc655c4ec611d0f9b430916075908bb8def866',
