@@ -265,6 +265,13 @@ const answers = [
     ],
   },
   {
+    code: 'Z7_8_5',
+    hashes: [
+      'cfe2af7b7d55d65fc6b6f62f7ee2589c17012346aff345667113e27969425834',
+      '59ef12ae818cfe9baf2a31e6a360c98d06de914fb40010f4daa9218219032b14',
+    ],
+  },
+  {
     code: 'Z9_6',
     hashes: [
       '385c313dfce1edf48a3f15eb1eab5b21ed957cbfe96a35041b7327e5a15c46bc',
