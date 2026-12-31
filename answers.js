@@ -108,6 +108,13 @@ const answers = [
     ],
   },
   {
+    code: 'B5_3_3_10',
+    hashes: [
+      'da1bde074d3922c11cbee598986ea3a2277fd01eb074f4c532d04c85132baf9f',
+      '5c60e475b1e4e2fa3a700e5dbb5e777f3996557c486921299f4a6087999e4b9f',
+    ],
+  },
+  {
     code: 'B7_8',
     hashes: [
       '656da0e2780c025aa719d3392ec47fdf20d9ebd2ef75fb6342ef9b53d6d16b41',
