@@ -30,8 +30,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$TEMPLATE_REPO" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]
-          # The template may be public and live in a different organization.
-          tag=$(curl -fsSL "https://api.github.com/repos/$TEMPLATE_REPO/releases/latest" | jq -er '.tag_name')
+          tag=$(gh api "repos/$TEMPLATE_REPO/releases/latest" --jq '.tag_name')
           [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
           template=$(mktemp -d)
           trap 'rm -rf "$template"' EXIT
